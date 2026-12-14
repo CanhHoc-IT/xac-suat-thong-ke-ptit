@@ -1,0 +1,34 @@
+# Hệ điều hành & Trình soạn thảo
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Node
+node_modules/
+
+# Tài liệu gốc, file bài nộp cá nhân & file nặng (PDF/DOCX)
+# Bỏ qua để repo nhẹ và tôn trọng bản quyền giáo trình gốc
+*.pdf
+*.docx
+*.doc
+BaiTap_Nop/
+Lecture-Slides-*/
+Phần 1.*/
+Phần 2.*/
+Tài liệu tham khảo (sách)/
+Ôn tập GK/
+Ôn tâp CK/
+
+# Lưu ý: Nếu để repository ở chế độ Public trên GitHub,
+# nên giữ dòng dưới đây để không đưa toàn văn giáo trình chuyển đổi lên công khai.
+# Nếu chỉ dùng cho cá nhân (Private repo), bạn có thể xóa dòng dưới nếu muốn lưu trữ kèm.
+BaiGiang-XSTK-ThayNguyenVanHung-Version-1.md

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Xác suất & Thống kê — Ôn tập Trọng tâm, Công thức & Bài tập Chi tiết</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="vendor/katex/katex.min.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Sidebar điều hướng -->
+    <aside id="sidebar" class="sidebar" aria-label="Điều hướng chương">
+      <div class="sidebar-brand">
+        <div class="brand-badge">XSTK</div>
+        <div>
+          <div class="brand-title">Xác suất Thống kê</div>
+          <div class="brand-sub">Giáo trình Thầy Nguyễn Văn Hưng</div>
+        </div>
+        <button id="closeSidebarBtn" class="icon-btn mobile-only" aria-label="Đóng menu">✕</button>
+      </div>
+
+      <nav class="sidebar-nav">
+        <button class="nav-item active" data-route="overview">
+          <span class="nav-icon">🏠</span>
+          <span class="nav-label">Tổng quan & Lộ trình</span>
+        </button>
+        <button class="nav-item" data-route="formulas">
+          <span class="nav-icon">📚</span>
+          <span class="nav-label">Tổng hợp công thức</span>
+          <span class="nav-pill" id="formulaCountBadge">0</span>
+        </button>
+        <button class="nav-item" data-route="critical">
+          <span class="nav-icon">🔥</span>
+          <span class="nav-label">Dạng bài đặc biệt chú ý</span>
+          <span class="nav-pill critical" id="criticalCountBadge">0</span>
+        </button>
+        <button class="nav-item" data-route="tables">
+          <span class="nav-icon">📐</span>
+          <span class="nav-label">Tra bảng & Phân phối</span>
+        </button>
+
+        <div class="nav-group-label">6 Chương Giáo trình</div>
+        <div id="chapterNavList" class="chapter-nav-list"></div>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="progress-card">
+          <div class="progress-row">
+            <span>Tiến độ bài tập</span>
+            <strong id="sidebarProgressText">0 / 0</strong>
+          </div>
+          <div class="progress-track">
+            <div id="sidebarProgressBar" class="progress-fill" style="width: 0%"></div>
+          </div>
+        </div>
+        <a class="source-link" href="../GiaiChiTiet-TatCa-BaiTap-XSTK.md" target="_blank" rel="noopener">
+          ✍️ Giải 256/256 Bài tập (.md)
+        </a>
+        <a class="source-link" href="../TongHop-CongThuc-XSTK.md" target="_blank" rel="noopener">
+          📚 Mở file Tổng hợp Công thức (.md)
+        </a>
+        <a class="source-link" href="../BaiGiang-XSTK-ThayNguyenVanHung-Version-1.md" target="_blank" rel="noopener">
+          📄 Mở bản Giáo trình đầy đủ (.md)
+        </a>
+      </div>
+    </aside>
+
+    <!-- Backdrop cho mobile -->
+    <div id="sidebarBackdrop" class="sidebar-backdrop"></div>
+
+    <!-- Khu vực nội dung chính -->
+    <div class="main-wrap">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button id="openSidebarBtn" class="icon-btn mobile-only" aria-label="Mở menu">☰</button>
+          <div id="breadcrumb" class="breadcrumb">Tổng quan môn học</div>
+        </div>
+
+        <div class="topbar-search">
+          <span class="search-icon">🔍</span>
+          <input
+            id="globalSearchInput"
+            type="search"
+            placeholder="Tìm công thức, dạng bài, Bayes, Student, hồi quy... (Ctrl+K)"
+            autocomplete="off"
+          />
+          <button id="clearSearchBtn" class="clear-search hidden" aria-label="Xóa tìm kiếm">✕</button>
+        </div>
+
+        <div class="topbar-actions">
+          <button id="themeToggleBtn" class="btn btn-ghost" title="Đổi giao diện Sáng/Tối">
+            <span id="themeIcon">🌙</span>
+            <span class="hide-sm">Giao diện</span>
+          </button>
+        </div>
+      </header>
+
+      <main id="mainContent" class="main-content">
+        <!-- Nội dung được render động bởi js/app.js -->
+      </main>
+    </div>
+  </div>
+
+  <!-- KaTeX (local offline-first) -->
+  <script defer src="vendor/katex/katex.min.js"></script>
+  <script defer src="vendor/katex/auto-render.min.js"></script>
+
+  <!-- Dữ liệu từng chương & bảng tra -->
+  <script src="js/data/tables.js"></script>
+  <script src="js/data/chapter1.js"></script>
+  <script src="js/data/chapter2.js"></script>
+  <script src="js/data/chapter3.js"></script>
+  <script src="js/data/chapter4.js"></script>
+  <script src="js/data/chapter5.js"></script>
+  <script src="js/data/chapter6.js"></script>
+  <script src="js/data/chapter1_extra.js"></script>
+  <script src="js/data/chapter2_extra.js"></script>
+  <script src="js/data/chapter3_extra.js"></script>
+  <script src="js/data/chapter4_extra.js"></script>
+  <script src="js/data/chapter5_extra_a.js"></script>
+  <script src="js/data/chapter5_extra_b.js"></script>
+  <script src="js/data/chapter6_extra.js"></script>
+  <script src="js/data/merge_extra.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
