@@ -93,20 +93,6 @@ Sau đó mở trình duyệt tại: `http://localhost:8765/`
 
 ---
 
-## 🌐 Xuất bản miễn phí lên GitHub Pages
-
-Sau khi đẩy mã nguồn lên GitHub, bạn có thể biến thư mục `xstk-web/` thành một trang web online miễn phí:
-
-1. Vào repository trên GitHub → chọn **Settings** → **Pages**.
-2. Ở mục **Build and deployment** → **Source**, chọn **Deploy from a branch**.
-3. Chọn nhánh **`main`** (hoặc `master`), thư mục **`/ (root)`**, rồi bấm **Save**.
-4. Sau 1–2 phút, trang web học tập của bạn sẽ truy cập được tại:
-   ```text
-   https://<ten-github-cua-ban>.github.io/<ten-repo>/xstk-web/
-   ```
-
----
-
 ## 🧪 Kiểm chứng dữ liệu & Chất lượng
 
 Dự án đi kèm bộ kiểm tra tự động để đảm bảo tính chính xác của số liệu và hiển thị công thức:
