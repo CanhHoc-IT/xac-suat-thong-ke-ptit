@@ -31,7 +31,8 @@ window.XSTK_DATA = window.XSTK_DATA || { chapters: [] };
         formulas: [
           {
             name: "Quy tắc ra quyết định chung",
-            latex: R`$$T_{\text{qs}} \in W \implies \text{Bác bỏ } H\ (\text{chấp nhận } K); \qquad T_{\text{qs}} \notin W \implies \text{Chưa đủ cơ sở bác bỏ } H\ (\text{chấp nhận } H)$$`,
+            latex: R`$$T_{\text{qs}} \in W \implies \text{Bác bỏ } H\ (\text{chấp nhận } K)$$
+$$T_{\text{qs}} \notin W \implies \text{Chưa đủ cơ sở bác bỏ } H\ (\text{chấp nhận } H)$$`,
             explain: "Giá trị tới hạn tra theo α (kiểm định 1 phía) hoặc α/2 (kiểm định 2 phía)."
           }
         ]
@@ -86,7 +87,8 @@ $$\text{TH3 (chưa biết }\sigma,\ n < 30,\ X\sim N\text{):}\quad t = \frac{\ov
         formulas: [
           {
             name: "Kiểm định phương sai σ² (chưa biết μ & đã biết μ = μ_0)",
-            latex: R`$$\text{Chưa biết }\mu:\quad \chi^2 = \frac{(n-1)s^2}{\sigma_0^2} \sim \chi^2(n-1) \qquad\big|\qquad \text{Đã biết }\mu_0:\quad \chi^2 = \frac{\sum_{i=1}^n (x_i - \mu_0)^2}{\sigma_0^2} \sim \chi^2(n)$$`,
+            latex: R`$$\text{Chưa biết }\mu:\quad \chi^2 = \frac{(n-1)s^2}{\sigma_0^2} \sim \chi^2(n-1)$$
+$$\text{Đã biết }\mu_0:\quad \chi^2 = \frac{\sum_{i=1}^n (x_i - \mu_0)^2}{\sigma_0^2} \sim \chi^2(n)$$`,
             explain: "Theo Bảng 5 (đuôi phải P(X > χ²(ν,α))=α): bác bỏ 2 phía khi χ² < χ²(ν, 1-α/2) hoặc χ² > χ²(ν, α/2); phía phải khi χ² > χ²(ν, α); phía trái khi χ² < χ²(ν, 1-α)."
           }
         ]
@@ -136,7 +138,8 @@ $$E_{ij} = \frac{n_i\, m_j}{n}, \qquad \text{Bác bỏ } H \text{ khi } \chi^2 >
           {
             name: "5.7.1: So sánh hai trung bình μ_1, μ_2",
             latex: R`$$\text{Biết }\sigma_1, \sigma_2\text{ hoặc } n_1,n_2 \ge 30:\quad t = \frac{\overline{x} - \overline{y}}{\sqrt{\dfrac{s_1^2}{n_1} + \dfrac{s_2^2}{n_2}}} \sim N(0, 1)$$
-$$n_1, n_2 < 30,\ \sigma_1 = \sigma_2:\quad t = \frac{\overline{x} - \overline{y}}{s\sqrt{\dfrac{1}{n_1}+\dfrac{1}{n_2}}} \sim t(n_1+n_2-2),\quad s^2 = \frac{(n_1-1)s_1^2 + (n_2-1)s_2^2}{n_1+n_2-2}$$
+$$n_1, n_2 < 30,\ \sigma_1 = \sigma_2:\quad t = \frac{\overline{x} - \overline{y}}{s\sqrt{\dfrac{1}{n_1}+\dfrac{1}{n_2}}} \sim t(n_1+n_2-2)$$
+$$\text{với } s^2 = \frac{(n_1-1)s_1^2 + (n_2-1)s_2^2}{n_1+n_2-2}$$
 $$\text{Nếu }\sigma_1 \neq \sigma_2\text{ (Welch):}\quad t = \frac{\overline{x}-\overline{y}}{\sqrt{\frac{s_1^2}{n_1}+\frac{s_2^2}{n_2}}} \sim t(\nu),\quad \nu \approx \frac{(s_1^2/n_1 + s_2^2/n_2)^2}{\frac{(s_1^2/n_1)^2}{n_1-1} + \frac{(s_2^2/n_2)^2}{n_2-1}}$$`,
             explain: "Chú ý ký hiệu nhất quán x̄ - ȳ tương ứng μ_1 - μ_2 khi xét chiều đối thuyết phía phải/trái!"
           },

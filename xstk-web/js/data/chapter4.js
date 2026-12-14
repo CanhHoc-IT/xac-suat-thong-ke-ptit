@@ -73,8 +73,9 @@ $$L(\theta) = \prod_{i=1}^n f(x_i; \theta), \qquad \ell(\theta) = \ln L(\theta),
         formulas: [
           {
             name: "4.3.1: KTC cho kỳ vọng μ (3 trường hợp)",
-            latex: R`$$\text{TH1 (biết }\sigma\text{) hoặc TH2 (chưa biết }\sigma,\ n\ge 30\text{):}\quad \varepsilon = u_{\alpha/2}\frac{\sigma\ (\text{hay } s)}{\sqrt{n}},\quad \mu \in (\overline{x} - \varepsilon,\ \overline{x} + \varepsilon)$$
-$$\text{TH3 (chưa biết }\sigma,\ n < 30,\ X\sim N\text{):}\quad \varepsilon = t(n-1,\ \alpha/2)\frac{s}{\sqrt{n}},\quad \mu \in (\overline{x} - \varepsilon,\ \overline{x} + \varepsilon)$$
+            latex: R`$$\mu \in (\overline{x} - \varepsilon,\ \overline{x} + \varepsilon) \qquad (\text{KTC hai phía, độ tin cậy } 1-\alpha)$$
+$$\text{TH1 (biết }\sigma\text{) / TH2 (}n\ge 30\text{):}\quad \varepsilon = u_{\alpha/2}\frac{\sigma\ (\text{hay } s)}{\sqrt{n}}$$
+$$\text{TH3 (chưa biết }\sigma,\ n < 30,\ X\sim N\text{):}\quad \varepsilon = t(n-1,\ \alpha/2)\frac{s}{\sqrt{n}}$$
 $$\text{Một phía } (1-\alpha):\quad \left(-\infty,\ \overline{x} + z_{\alpha}\frac{\sigma}{\sqrt{n}}\right) \ \text{hoặc}\ \left(\overline{x} - z_{\alpha}\frac{\sigma}{\sqrt{n}},\ +\infty\right)$$`,
             explain: "Với TH3 một phía thay z_α bằng t(n-1, α). Kích thước mẫu cần thiết: n >= (u_{α/2} σ / ε_0)²."
           },
@@ -86,7 +87,8 @@ $$\text{Cỡ mẫu khi biết } f:\ n \ge \left(\frac{u_{\alpha/2}}{\varepsilon_
           },
           {
             name: "4.3.3: KTC cho phương sai σ² & độ lệch chuẩn σ (khi X ~ N)",
-            latex: R`$$\text{Chưa biết }\mu:\quad \sigma^2 \in \left(\frac{(n-1)s^2}{\chi^2_{\text{trên}}},\ \frac{(n-1)s^2}{\chi^2_{\text{dưới}}}\right), \qquad \chi^2_{\text{trên}} = \chi^2(n-1,\ \alpha/2) > \chi^2_{\text{dưới}} = \chi^2(n-1,\ 1-\alpha/2)$$
+            latex: R`$$\text{Chưa biết }\mu:\quad \sigma^2 \in \left(\frac{(n-1)s^2}{\chi^2_{\text{trên}}},\ \frac{(n-1)s^2}{\chi^2_{\text{dưới}}}\right)$$
+$$\chi^2_{\text{trên}} = \chi^2(n-1,\ \alpha/2) > \chi^2_{\text{dưới}} = \chi^2(n-1,\ 1-\alpha/2)$$
 $$\text{Đã biết }\mu:\quad \sigma^2 \in \left(\frac{\sum_{i=1}^n (x_i-\mu)^2}{\chi^2(n,\ \alpha/2)},\ \frac{\sum_{i=1}^n (x_i-\mu)^2}{\chi^2(n,\ 1-\alpha/2)}\right)$$`,
             explain: "Lấy căn bậc hai hai đầu mút để được KTC cho độ lệch chuẩn σ.",
             note: "⚠️ Cảnh báo bẫy ký hiệu ở trang 290 sách gốc: Bảng 5 (tr. 392) dùng đuôi phải P(X > χ²(ν,α))=α nên χ²(ν, α/2) > χ²(ν, 1-α/2). Trong khi trang 290 lại ghi mẫu cận dưới là χ²_ν(1-α/2) (theo kiểu đuôi trái). Hãy nhớ quy tắc bất biến: Cận dưới luôn chia cho giá trị χ² LỚN, cận trên chia cho giá trị χ² NHỎ!"

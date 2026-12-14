@@ -62,7 +62,8 @@ $$D[aX + b] = a^2 D[X], \qquad D[X \pm Y] = D[X] + D[Y] \ \text{(khi } X, Y \tex
           },
           {
             name: "Mốt (Mod) & Trung vị (Med)",
-            latex: R`$$x_{\text{mod}} = \arg\max_x p(x) \ (\text{hoặc } P(X=x_i)), \qquad F(m) = P(X \le m) = 0{,}5 \ (\text{liên tục})$$`,
+            latex: R`$$x_{\text{mod}} = \arg\max_x p(x) \quad (\text{hoặc } P(X=x_i))$$
+$$F(m) = P(X \le m) = 0{,}5 \quad (\text{biến liên tục})$$`,
             explain: "Với biến liên tục trên miền đóng $[a, b]$, $x_{\\text{mod}}$ có thể rơi vào điểm cực trị trong khoảng hoặc ngay tại hai đầu mút $a, b$."
           }
         ]
@@ -82,7 +83,8 @@ $$D[aX + b] = a^2 D[X], \qquad D[X \pm Y] = D[X] + D[Y] \ \text{(khi } X, Y \tex
             name: "2.3.1 – 2.3.3: Nhị thức, Poisson, Siêu bội",
             latex: R`$$B(n,p):\ P(X=k)=C_n^k p^k q^{n-k},\quad E[X]=np,\quad D[X]=npq$$
 $$P(\lambda):\ P(X=k)=\frac{e^{-\lambda}\lambda^k}{k!},\quad E[X]=\lambda,\quad D[X]=\lambda,\quad \text{Mod}=\lfloor\lambda\rfloor$$
-$$H(N,M,n):\ P(X=k)=\frac{C_M^k C_{N-M}^{n-k}}{C_N^n},\quad E[X]=n\frac{M}{N},\quad D[X]=n\frac{M}{N}\left(1-\frac{M}{N}\right)\frac{N-n}{N-1}$$`,
+$$H(N,M,n):\quad P(X=k)=\frac{C_M^k C_{N-M}^{n-k}}{C_N^n}$$
+$$E[X]=n\frac{M}{N},\qquad D[X]=n\frac{M}{N}\left(1-\frac{M}{N}\right)\frac{N-n}{N-1}$$`,
             explain: "Khi tổng thể N rất lớn so với mẫu n (n/N <= 0,05), siêu bội xấp xỉ tốt bằng nhị thức B(n, M/N)."
           },
           {
@@ -102,7 +104,8 @@ $$\text{Exp}(\theta):\ p(x)=\frac{1}{\theta}e^{-x/\theta}\ (x>0),\quad F(x)=1-e^
           },
           {
             name: "2.3.7 – 2.3.9: χ²(n), Student t(n) & Xấp xỉ Nhị thức (Poisson / Moivre–Laplace)",
-            latex: R`$$\chi^2(n):\ E[Y]=n,\ D[Y]=2n \qquad\big|\qquad t(n):\ E[T]=0\ (n>1),\ D[T]=\frac{n}{n-2}\ (n>2)$$
+            latex: R`$$\chi^2(n):\ E[Y]=n,\quad D[Y]=2n$$
+$$t(n):\ E[T]=0\ (n>1),\quad D[T]=\frac{n}{n-2}\ (n>2)$$
 $$\text{Poisson (}n\text{ lớn, }p\text{ nhỏ): } P_n(k) \approx \frac{e^{-\lambda}\lambda^k}{k!}\ (\lambda = np)$$
 $$\text{Moivre–Laplace (}np, nq \ge 5\text{): } P(k_1 \le X \le k_2) \approx \Phi\!\left(\frac{k_2 - np}{\sqrt{npq}}\right) - \Phi\!\left(\frac{k_1 - np}{\sqrt{npq}}\right)$$`,
             explain: "Có thể hiệu chỉnh liên tục $\\pm 0{,}5$ ở $k_1 - 0{,}5$ và $k_2 + 0{,}5$ trong Moivre–Laplace để kết quả sát phân phối nhị thức hơn khi $n$ vừa phải."

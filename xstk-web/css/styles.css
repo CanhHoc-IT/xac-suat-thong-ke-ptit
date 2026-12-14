@@ -698,17 +698,18 @@ code, pre, .mono {
 
 .formula-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-  gap: 12px;
-  margin-top: 12px;
+  grid-template-columns: 1fr;
+  gap: 14px;
+  margin-top: 14px;
 }
 
 .formula-card {
+  min-width: 0;
   background: var(--surface-formula);
   border: 1px solid var(--primary-border);
   border-left: 4px solid var(--primary);
   border-radius: var(--radius-sm);
-  padding: 13px 15px;
+  padding: 14px 18px;
 }
 
 .formula-title {

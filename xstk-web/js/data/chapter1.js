@@ -25,8 +25,8 @@ window.XSTK_DATA = window.XSTK_DATA || { chapters: [] };
         summary: "Các quy tắc đếm cơ bản và 4 cấu hình tổ hợp cốt lõi để tính số phần tử không gian mẫu và số kết quả thuận lợi.",
         concepts: [
           "Nguyên lý cộng: công việc chia thành k phương án loại trừ nhau; Nguyên lý nhân: công việc gồm k bước liên tiếp.",
-          "Hoán vị P_n: sắp xếp n phần tử khác nhau vào n vị trí (có thứ tự).",
-          "Chỉnh hợp A_n^k vs Tổ hợp C_n^k: cùng chọn k từ n phần tử không hoàn lại; chỉnh hợp có xét thứ tự, tổ hợp không xét thứ tự.",
+          "Hoán vị $P_n$: sắp xếp $n$ phần tử khác nhau vào $n$ vị trí (có thứ tự).",
+          "Chỉnh hợp $A_n^k$ vs Tổ hợp $C_n^k$: cùng chọn $k$ từ $n$ phần tử không hoàn lại; chỉnh hợp có xét thứ tự, tổ hợp không xét thứ tự.",
           "Chỉnh hợp lặp $\\overline{A}_n^k = n^k$: chọn $k$ lần có hoàn lại, có thứ tự (ví dụ xếp $k$ khách vào $n$ tầng/toa)."
         ],
         formulas: [
@@ -43,7 +43,7 @@ window.XSTK_DATA = window.XSTK_DATA || { chapters: [] };
           {
             name: "Chỉnh hợp, Chỉnh hợp lặp & Tổ hợp",
             latex: R`$$A_n^k = \frac{n!}{(n-k)!}, \qquad \overline{A}_n^k = n^k, \qquad C_n^k = \binom{n}{k} = \frac{n!}{k!(n-k)!}$$`,
-            explain: "Chú ý quy ước 0! = 1, C_n^0 = C_n^n = 1."
+            explain: "Chú ý quy ước $0! = 1$, $C_n^0 = C_n^n = 1$."
           }
         ]
       },
@@ -107,7 +107,7 @@ $$P(A_1A_2\cdots A_n) = P(A_1)P(A_2|A_1)\cdots P(A_n|A_1\cdots A_{n-1})$$`,
           },
           {
             name: "Công thức cộng mở rộng cho 3 biến cố",
-            latex: R`$$P(A \cup B \cup C) = P(A)+P(B)+P(C) - P(AB)-P(BC)-P(CA) + P(ABC)$$`,
+            latex: R`$$\begin{aligned} P(A \cup B \cup C) &= P(A) + P(B) + P(C) \\ &\quad - P(AB) - P(BC) - P(CA) + P(ABC) \end{aligned}$$`,
             explain: "Khi $n$ biến cố độc lập, tính 'ít nhất 1 xảy ra' nhanh nhất qua biến cố đối: $1 - \\prod_{i=1}^n (1 - P(A_i))$."
           },
           {
